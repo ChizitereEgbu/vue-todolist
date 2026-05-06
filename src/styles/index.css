@@ -1,0 +1,263 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+*::first-letter {
+  text-transform: uppercase;
+}
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+}
+
+#root, #app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  width: 90%;
+  height: 100vh;
+}
+
+body {
+  margin: 0;
+}
+
+.backdrop {
+  position: fixed;
+  background-color: #121217dd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  inset: 0;
+  backdrop-filter: blur(8px);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+  background-color: #121217;
+  padding: 20px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+}
+
+h2, h3 {
+  color: #9398ff;
+  min-width: 0;
+  overflow-wrap: break-word;
+  white-space: wrap;
+  max-width: 100%;
+}
+
+span {
+  display: inline-block;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#app-header {
+  display: flex;
+  flex-direction: column;
+  align-items: normal;
+  gap: 10px;
+}
+
+#plus-icon {
+  display: flex;
+  border: 1px solid transparent;
+  border-radius: 100%;
+  padding: 10px;
+  color: #242424;
+  background-color: #646cff;
+  font-size: x-large;
+  cursor: pointer;
+}
+
+button {
+  color: #242424;
+  background-color: #d4d4f2;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0;
+}
+#search-bar {
+  display: flex;
+  align-items: center;
+  padding: 3px 5px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background-color: #d4d4f2;
+  box-sizing: initial;
+  max-width: 200px;
+  width: 50%;
+  color: #242424;
+}
+#search-bar input {
+  height: 30px;
+  padding: 5px;
+  border: none;
+  outline: none;
+  background-color: inherit;
+  color: inherit;
+  width: 100%;
+}
+#search-icon {
+  color: inherit;
+}
+
+#filter {
+  display: flex;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  width: 40%;
+  max-width: 150px;
+  height: 100%;
+  overflow: hidden;
+}
+#filter button {
+  font-weight: bold;
+  display: inline-block;
+  padding: 2px;
+  letter-spacing: none;
+  height: 100%;
+  border: none;
+  transition: 0.2s;
+  cursor: pointer;
+}
+#filter #all {
+  width: 30%;
+}
+#filter #completed {
+  width: 70%;
+}
+.active {
+  background-color: #242424;
+  color: #646cff;
+}
+
+#todo-app {
+  max-width: 450px;
+  height: 90vh;
+  max-height: 750px;
+}
+
+#todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #242424 #646cff;
+  padding: 2px 10px 0 1px;
+  flex: 1;
+}
+
+.todo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid transparent;
+  background-color: #15173711;
+  border-radius: 10px;
+  padding: 5px 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 0 1px 0px #151737;
+  transition: 0.2s;
+  cursor: default;
+}
+.todo:hover {
+  box-shadow: 0 0 2px 1px #646cff;
+}
+.todo-title {
+  font-weight: bold;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+input[type="checkbox"] {
+  transform: scale(1.1);
+  accent-color: #444444;
+  appearance: auto;
+  border: none;
+}
+
+label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  max-width: 90%;
+  cursor: pointer;
+}
+
+#pagination-controls {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 5px;
+}
+
+#page-navigator {
+  width: 45%;
+  max-width: 110px;
+  color: #d4d4f2;
+  display: flex;
+  justify-content: end;
+}
+#page-tracker {
+  display: flex;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background-color: #151737;
+  padding: 3px 5px;
+  width: 45%;
+  max-width: 200px;
+  font-weight: bold;
+}
+.navigators {
+  display: inline-block;
+  border: 1px solid #d4d4f2;
+  border-radius: 5px;
+  padding: 5px 10px;
+  background-color: #151737;
+  transition: 0.2s;
+  cursor: pointer;
+}
+.navigators:hover {
+  background-color: #242424;
+  border-color: #646cff;
+  color: #646cff;
+}
+#page-number {
+  display: inline-block;
+  padding: 5px 10px;
+  font-size: 1.1rem;
+}
+
+.disappear, .search-disappear, .filter-disappear {
+  display: none;
+}
+
+@media (max-width: 769px) {
+  #todo-list {
+    flex-direction: column;
+  }
+  .todo {
+    width: 100%;
+  }
+}

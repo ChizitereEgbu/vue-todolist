@@ -1,0 +1,75 @@
+#details-container {
+  max-width: 400px;
+  align-self: center;
+}
+
+#navigate-back {
+    background-color: #151737;
+    border-radius: 5px;
+    border: 1px solid #d4d4f2;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+#todo-details {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+  gap: 10px;
+}
+
+#main-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background-color: #151737;
+  padding: 10px;
+  box-shadow: 0 1px 2px 1px #646cff44;
+}
+
+h2 {
+    font-size: 1.6rem;
+}
+
+#extra-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+}
+
+#extra-details h3 {
+    color: #9398ff;
+    font-size: 1rem;
+}
+
+#extra-details p {
+    font-size: 0.9rem;
+}
+
+.details {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background-color: #151737;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.operations-btns {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+.operations-btns button {
+  background-color: #242424;
+  color: inherit;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 10px 0;
+  width: 49%;
+  cursor: pointer;
+}
