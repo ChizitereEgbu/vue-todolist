@@ -1,0 +1,1 @@
+import{g as e,s as t}from"./runtime-core.esm-bundler-Gh6P0VNQ.js";import{t as n}from"./index-Cj8siq60.js";var r={};function i(n,r){return e(),t(`div`,null,`PAGE NOT FOUND`)}var a=n(r,[[`render`,i]]);export{a as default};
